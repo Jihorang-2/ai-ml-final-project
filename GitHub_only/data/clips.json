@@ -1,0 +1,134 @@
+[
+  {
+    "id": "raw_arm_raise_aeb98b7b97ba",
+    "group": "raw",
+    "label": "arm_raise",
+    "file": "raw_keypoints/arm_raise/raw_arm_raise_aeb98b7b97ba.npz"
+  },
+  {
+    "id": "raw_arm_raise_c1b27ccd55cc",
+    "group": "raw",
+    "label": "arm_raise",
+    "file": "raw_keypoints/arm_raise/raw_arm_raise_c1b27ccd55cc.npz"
+  },
+  {
+    "id": "raw_arm_raise_4529fe3236f9",
+    "group": "raw",
+    "label": "arm_raise",
+    "file": "raw_keypoints/arm_raise/raw_arm_raise_4529fe3236f9.npz"
+  },
+  {
+    "id": "raw_arm_raise_cefbf5524712",
+    "group": "raw",
+    "label": "arm_raise",
+    "file": "raw_keypoints/arm_raise/raw_arm_raise_cefbf5524712.npz"
+  },
+  {
+    "id": "raw_arm_raise_74265127a695",
+    "group": "raw",
+    "label": "arm_raise",
+    "file": "raw_keypoints/arm_raise/raw_arm_raise_74265127a695.npz"
+  },
+  {
+    "id": "raw_jumping_jack_fe9f7457dbd6",
+    "group": "raw",
+    "label": "jumping_jack",
+    "file": "raw_keypoints/jumping_jack/raw_jumping_jack_fe9f7457dbd6.npz"
+  },
+  {
+    "id": "raw_jumping_jack_27fdbd4d3eef",
+    "group": "raw",
+    "label": "jumping_jack",
+    "file": "raw_keypoints/jumping_jack/raw_jumping_jack_27fdbd4d3eef.npz"
+  },
+  {
+    "id": "raw_jumping_jack_43acd76ff02f",
+    "group": "raw",
+    "label": "jumping_jack",
+    "file": "raw_keypoints/jumping_jack/raw_jumping_jack_43acd76ff02f.npz"
+  },
+  {
+    "id": "raw_jumping_jack_0f3b32f1c1c4",
+    "group": "raw",
+    "label": "jumping_jack",
+    "file": "raw_keypoints/jumping_jack/raw_jumping_jack_0f3b32f1c1c4.npz"
+  },
+  {
+    "id": "raw_jumping_jack_46a3f4749ea4",
+    "group": "raw",
+    "label": "jumping_jack",
+    "file": "raw_keypoints/jumping_jack/raw_jumping_jack_46a3f4749ea4.npz"
+  },
+  {
+    "id": "raw_squat_38d09e9ce49d",
+    "group": "raw",
+    "label": "squat",
+    "file": "raw_keypoints/squat/raw_squat_38d09e9ce49d.npz"
+  },
+  {
+    "id": "raw_squat_1bf77f36e3ed",
+    "group": "raw",
+    "label": "squat",
+    "file": "raw_keypoints/squat/raw_squat_1bf77f36e3ed.npz"
+  },
+  {
+    "id": "raw_squat_ca11b2000616",
+    "group": "raw",
+    "label": "squat",
+    "file": "raw_keypoints/squat/raw_squat_ca11b2000616.npz"
+  },
+  {
+    "id": "raw_squat_722e91ad2fd7",
+    "group": "raw",
+    "label": "squat",
+    "file": "raw_keypoints/squat/raw_squat_722e91ad2fd7.npz"
+  },
+  {
+    "id": "raw_squat_8bd2d4279196",
+    "group": "raw",
+    "label": "squat",
+    "file": "raw_keypoints/squat/raw_squat_8bd2d4279196.npz"
+  },
+  {
+    "id": "test_arm_raise_63448fc5e298",
+    "group": "test",
+    "label": "arm_raise",
+    "file": "test_keypoints/arm_raise/test_arm_raise_63448fc5e298.npz"
+  },
+  {
+    "id": "test_arm_raise_0e2da195ea5e",
+    "group": "test",
+    "label": "arm_raise",
+    "file": "test_keypoints/arm_raise/test_arm_raise_0e2da195ea5e.npz"
+  },
+  {
+    "id": "test_arm_raise_17ee77c123da",
+    "group": "test",
+    "label": "arm_raise",
+    "file": "test_keypoints/arm_raise/test_arm_raise_17ee77c123da.npz"
+  },
+  {
+    "id": "test_jumping_jack_603e43bdd5d6",
+    "group": "test",
+    "label": "jumping_jack",
+    "file": "test_keypoints/jumping_jack/test_jumping_jack_603e43bdd5d6.npz"
+  },
+  {
+    "id": "test_jumping_jack_ced85f9483d2",
+    "group": "test",
+    "label": "jumping_jack",
+    "file": "test_keypoints/jumping_jack/test_jumping_jack_ced85f9483d2.npz"
+  },
+  {
+    "id": "test_squat_86e0d23e598c",
+    "group": "test",
+    "label": "squat",
+    "file": "test_keypoints/squat/test_squat_86e0d23e598c.npz"
+  },
+  {
+    "id": "test_squat_fbe0fd84a61a",
+    "group": "test",
+    "label": "squat",
+    "file": "test_keypoints/squat/test_squat_fbe0fd84a61a.npz"
+  }
+]

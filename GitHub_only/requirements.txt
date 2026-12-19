@@ -1,0 +1,12 @@
+# Python 3.12 (x86_64 CPU). Python 3.10 on Windows is also supported.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+matplotlib==3.10.8
+Pillow>=10,<14
+imageio-ffmpeg==0.6.0
+protobuf==4.25.8
+jax==0.4.35
+jaxlib==0.4.35

@@ -1,0 +1,133 @@
+{
+  "chosen": "B",
+  "models": [
+    {
+      "model": "A",
+      "epoch": 6,
+      "train_loss": 0.20793584131059192,
+      "train_acc": 0.9523809523809523,
+      "val_loss": 0.2091425508260727,
+      "val_acc": 0.9666666666666667,
+      "params": 388739
+    },
+    {
+      "model": "B",
+      "epoch": 10,
+      "train_loss": 0.1265438066588508,
+      "train_acc": 0.9841269841269841,
+      "val_loss": 0.1270332634449005,
+      "val_acc": 0.9666666666666667,
+      "params": 388739
+    },
+    {
+      "model": "C",
+      "epoch": 7,
+      "train_loss": 0.32622810394044904,
+      "train_acc": 0.9206349206349206,
+      "val_loss": 0.3323165476322174,
+      "val_acc": 0.9666666666666667,
+      "params": 388739
+    },
+    {
+      "model": "D",
+      "epoch": 12,
+      "train_loss": 0.20037703440775947,
+      "train_acc": 0.9761904761904762,
+      "val_loss": 0.22662372887134552,
+      "val_acc": 0.9666666666666667,
+      "params": 192323
+    }
+  ],
+  "training_split": [
+    {
+      "id": "raw_arm_raise_4529fe3236f9",
+      "label": "arm_raise",
+      "split": "train",
+      "windows": 11
+    },
+    {
+      "id": "raw_arm_raise_74265127a695",
+      "label": "arm_raise",
+      "split": "train",
+      "windows": 10
+    },
+    {
+      "id": "raw_arm_raise_aeb98b7b97ba",
+      "label": "arm_raise",
+      "split": "train",
+      "windows": 9
+    },
+    {
+      "id": "raw_arm_raise_c1b27ccd55cc",
+      "label": "arm_raise",
+      "split": "train",
+      "windows": 10
+    },
+    {
+      "id": "raw_arm_raise_cefbf5524712",
+      "label": "arm_raise",
+      "split": "val",
+      "windows": 10
+    },
+    {
+      "id": "raw_jumping_jack_0f3b32f1c1c4",
+      "label": "jumping_jack",
+      "split": "train",
+      "windows": 11
+    },
+    {
+      "id": "raw_jumping_jack_27fdbd4d3eef",
+      "label": "jumping_jack",
+      "split": "train",
+      "windows": 13
+    },
+    {
+      "id": "raw_jumping_jack_43acd76ff02f",
+      "label": "jumping_jack",
+      "split": "train",
+      "windows": 11
+    },
+    {
+      "id": "raw_jumping_jack_46a3f4749ea4",
+      "label": "jumping_jack",
+      "split": "val",
+      "windows": 11
+    },
+    {
+      "id": "raw_jumping_jack_fe9f7457dbd6",
+      "label": "jumping_jack",
+      "split": "train",
+      "windows": 11
+    },
+    {
+      "id": "raw_squat_1bf77f36e3ed",
+      "label": "squat",
+      "split": "train",
+      "windows": 10
+    },
+    {
+      "id": "raw_squat_38d09e9ce49d",
+      "label": "squat",
+      "split": "train",
+      "windows": 11
+    },
+    {
+      "id": "raw_squat_722e91ad2fd7",
+      "label": "squat",
+      "split": "val",
+      "windows": 9
+    },
+    {
+      "id": "raw_squat_8bd2d4279196",
+      "label": "squat",
+      "split": "train",
+      "windows": 9
+    },
+    {
+      "id": "raw_squat_ca11b2000616",
+      "label": "squat",
+      "split": "train",
+      "windows": 10
+    }
+  ]
+}
