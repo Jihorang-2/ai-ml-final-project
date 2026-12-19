@@ -1,0 +1,853 @@
+{
+  "model": "B",
+  "videos": [
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5277301669120789,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.6968128681182861,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5044655799865723,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.8927239775657654,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.6807661652565002,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.6284679770469666,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.8463007807731628,
+      "correct": 0
+    }
+  ],
+  "windows": [
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 13,
+      "end": 43,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.9813087582588196,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 28,
+      "end": 58,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5631236433982849,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 43,
+      "end": 73,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.688224732875824,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 58,
+      "end": 88,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.6472851037979126,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 73,
+      "end": 103,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.508682131767273,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 88,
+      "end": 118,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.8005408048629761,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 103,
+      "end": 133,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.7059518694877625,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 118,
+      "end": 148,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5935716032981873,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 133,
+      "end": 163,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.566959023475647,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 148,
+      "end": 178,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5525159239768982,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 163,
+      "end": 193,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.7984945178031921,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_0e2da195ea5e",
+      "start": 178,
+      "end": 208,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8728581070899963,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 8,
+      "end": 38,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.6007685661315918,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 23,
+      "end": 53,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.6688022017478943,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 38,
+      "end": 68,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.7539750337600708,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 53,
+      "end": 83,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8201882839202881,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 68,
+      "end": 98,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8961303234100342,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 83,
+      "end": 113,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8826625943183899,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 98,
+      "end": 128,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.6949942708015442,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 113,
+      "end": 143,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.8023029565811157,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 128,
+      "end": 158,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5272728204727173,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 143,
+      "end": 173,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.7450101971626282,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_17ee77c123da",
+      "start": 158,
+      "end": 188,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8977270126342773,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 8,
+      "end": 38,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.8082563281059265,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 23,
+      "end": 53,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.5219679474830627,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 38,
+      "end": 68,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.83565753698349,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 53,
+      "end": 83,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.6629945039749146,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 68,
+      "end": 98,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.7552922368049622,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 83,
+      "end": 113,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.9304404258728027,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 98,
+      "end": 128,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.9193906784057617,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 113,
+      "end": 143,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.9703574180603027,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 128,
+      "end": 158,
+      "actual": "arm_raise",
+      "predicted": "arm_raise",
+      "confidence": 0.9731003046035767,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 143,
+      "end": 173,
+      "actual": "arm_raise",
+      "predicted": "squat",
+      "confidence": 0.5925646424293518,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 158,
+      "end": 188,
+      "actual": "arm_raise",
+      "predicted": "squat",
+      "confidence": 0.8862197399139404,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 173,
+      "end": 203,
+      "actual": "arm_raise",
+      "predicted": "squat",
+      "confidence": 0.5007765293121338,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 188,
+      "end": 218,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.8999477028846741,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 203,
+      "end": 233,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.9285324215888977,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 218,
+      "end": 248,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.8640927672386169,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_arm_raise_63448fc5e298",
+      "start": 233,
+      "end": 263,
+      "actual": "arm_raise",
+      "predicted": "jumping_jack",
+      "confidence": 0.5344707369804382,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 3,
+      "end": 33,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.6678174734115601,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 18,
+      "end": 48,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.7240869402885437,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 33,
+      "end": 63,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9490511417388916,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 48,
+      "end": 78,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9684452414512634,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 63,
+      "end": 93,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9675696492195129,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 78,
+      "end": 108,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.965073823928833,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 93,
+      "end": 123,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9626307487487793,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 108,
+      "end": 138,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.95304274559021,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 123,
+      "end": 153,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.944807767868042,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 138,
+      "end": 168,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9425213932991028,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 153,
+      "end": 183,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9340354800224304,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_603e43bdd5d6",
+      "start": 168,
+      "end": 198,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.7336058020591736,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 2,
+      "end": 32,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9237572550773621,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 17,
+      "end": 47,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.9105481505393982,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 32,
+      "end": 62,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.7861118316650391,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 47,
+      "end": 77,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.8098452091217041,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 62,
+      "end": 92,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.6500623226165771,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 77,
+      "end": 107,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.6607041954994202,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 92,
+      "end": 122,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.5784136652946472,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 107,
+      "end": 137,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.572413980960846,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 122,
+      "end": 152,
+      "actual": "jumping_jack",
+      "predicted": "jumping_jack",
+      "confidence": 0.5697863698005676,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_jumping_jack_ced85f9483d2",
+      "start": 137,
+      "end": 167,
+      "actual": "jumping_jack",
+      "predicted": "arm_raise",
+      "confidence": 0.6092481017112732,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 5,
+      "end": 35,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.5415019989013672,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 20,
+      "end": 50,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.540454626083374,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 35,
+      "end": 65,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.7091752290725708,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 50,
+      "end": 80,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.6202846765518188,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 65,
+      "end": 95,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.6797676682472229,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 80,
+      "end": 110,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.720098614692688,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 95,
+      "end": 125,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.5340325236320496,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_86e0d23e598c",
+      "start": 110,
+      "end": 140,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.6824286580085754,
+      "correct": 1
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 3,
+      "end": 33,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.7194566130638123,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 18,
+      "end": 48,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.6413500905036926,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 33,
+      "end": 63,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.8905329704284668,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 48,
+      "end": 78,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9706476926803589,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 63,
+      "end": 93,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9815160036087036,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 78,
+      "end": 108,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9583646655082703,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 93,
+      "end": 123,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9482417106628418,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 108,
+      "end": 138,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9113624095916748,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 123,
+      "end": 153,
+      "actual": "squat",
+      "predicted": "jumping_jack",
+      "confidence": 0.9458761811256409,
+      "correct": 0
+    },
+    {
+      "model": "B",
+      "id": "test_squat_fbe0fd84a61a",
+      "start": 138,
+      "end": 168,
+      "actual": "squat",
+      "predicted": "squat",
+      "confidence": 0.4961148798465729,
+      "correct": 1
+    }
+  ]
+}
